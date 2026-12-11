@@ -56,6 +56,7 @@ I’m building this collection one accepted problem at a time. The repository co
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/0022-generate-parentheses) |
+| [3983-subsequence-after-one-replacement](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -80,4 +81,8 @@ I’m building this collection one accepted problem at a time. The repository co
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
+## Two Pointers
+|  |
+| ------- |
+| [3983-subsequence-after-one-replacement](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 <!---LeetCode Topics End-->
