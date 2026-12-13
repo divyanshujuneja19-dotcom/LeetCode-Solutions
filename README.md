@@ -56,6 +56,7 @@ I’m building this collection one accepted problem at a time. The repository co
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/0022-generate-parentheses) |
+| [1844-replace-all-digits-with-characters](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
