@@ -62,6 +62,7 @@ I’m building this collection one accepted problem at a time. The repository co
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/0022-generate-parentheses) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Backtracking
 |  |
 | ------- |
@@ -73,6 +74,7 @@ I’m building this collection one accepted problem at a time. The repository co
 ## Array
 |  |
 | ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
@@ -99,4 +101,8 @@ I’m building this collection one accepted problem at a time. The repository co
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
