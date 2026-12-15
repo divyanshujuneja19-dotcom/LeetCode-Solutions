@@ -74,6 +74,7 @@ I’m building this collection one accepted problem at a time. The repository co
 ## Array
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -104,5 +105,14 @@ I’m building this collection one accepted problem at a time. The repository co
 ## Matrix
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
