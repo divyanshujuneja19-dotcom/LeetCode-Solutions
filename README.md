@@ -75,6 +75,7 @@ I’m building this collection one accepted problem at a time. The repository co
 ## Array
 |  |
 | ------- |
+| [1260-shift-2d-grid](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/1260-shift-2d-grid) |
 | [1992-find-all-groups-of-farmland](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -87,6 +88,7 @@ I’m building this collection one accepted problem at a time. The repository co
 ## Simulation
 |  |
 | ------- |
+| [1260-shift-2d-grid](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/1260-shift-2d-grid) |
 | [2295-replace-elements-in-an-array](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Two Pointers
 |  |
@@ -107,6 +109,7 @@ I’m building this collection one accepted problem at a time. The repository co
 ## Matrix
 |  |
 | ------- |
+| [1260-shift-2d-grid](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/1260-shift-2d-grid) |
 | [1992-find-all-groups-of-farmland](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Depth-First Search
