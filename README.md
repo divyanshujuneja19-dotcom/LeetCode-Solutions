@@ -81,6 +81,7 @@ I’m building this collection one accepted problem at a time. The repository co
 | [2295-replace-elements-in-an-array](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -120,4 +121,8 @@ I’m building this collection one accepted problem at a time. The repository co
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
