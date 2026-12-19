@@ -57,6 +57,7 @@ I’m building this collection one accepted problem at a time. The repository co
 | ------- |
 | [0022-generate-parentheses](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/0022-generate-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
@@ -77,6 +78,7 @@ I’m building this collection one accepted problem at a time. The repository co
 |  |
 | ------- |
 | [1260-shift-2d-grid](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/1260-shift-2d-grid) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -96,6 +98,7 @@ I’m building this collection one accepted problem at a time. The repository co
 ## Two Pointers
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/divyanshujuneja19-dotcom/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
 |  |
